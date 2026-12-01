@@ -28,35 +28,27 @@ interface Hackathon {
 }
 
 const EXPERIMENTS: Experiment[] = [
+ 
   {
     id: 1,
-    title: 'Semantic Hadith Search Engine',
-    category: 'AI & NLP',
-    status: 'Live Beta',
-    description: 'Vector-based search engine allowing natural language queries across authenticated narrations with contextual cross-referencing.',
-    tags: ['Embeddings', 'React', 'Vector DB'],
-    link: '#'
-  },
-  {
-    id: 2,
     title: 'Isnad Chain Visualizer',
     category: 'Data Viz',
     status: 'Alpha',
     description: 'Interactive node-graph mapping narrator chains, historical eras, and geographical intersections in real time.',
     tags: ['D3.js', 'Graph Theory', 'TypeScript'],
-    link: '#'
+    link: 'https://sanadgraph.sahihfinder.com'
   },
   {
-    id: 3,
+    id: 2,
     title: 'Fun classical interactive Sahih Atlas',
     category: 'NEW projects',
     status: 'Prototype',
     description: 'Like a 3D interactive live map of the Sahih Hadith and seerah!',
     tags: ['JSX', 'TypeScirpt', 'React'],
-    link: '/atlas-testing'
+    link: '/sahih-atlas'
   },
   {
-    id: 4,
+    id: 3,
     title: 'SahihFinder Public GraphQL API',
     category: 'Developer Tools',
     status: 'In Testing',
