@@ -21,6 +21,7 @@ export default function SahihAtlas() {
   const currentEpoch = ATLAS_DATA[epochIdx];
   const currentEvent = currentEpoch.events[eventIdx];
 
+  // Initialize Leaflet Map once
   useEffect(() => {
     if (!mapContainerRef.current || mapInstanceRef.current) return;
 
@@ -29,13 +30,18 @@ export default function SahihAtlas() {
       5
     );
 
-    L.tileLayer('https://{s}://{z}/{x}/{y}{r}.png', {
-      attribution: '&copy; OpenStreetMap &copy; CARTO',
+    L.tileLayer('https://openstreetmap.org{z}/{x}/{y}.png', {
+      attribution: '&copy; OpenStreetMap contributors',
       maxZoom: 18
     }).addTo(map);
 
     layerGroupRef.current = L.layerGroup().addTo(map);
     mapInstanceRef.current = map;
+
+    // Ensure tiles calculate container dimensions accurately
+    setTimeout(() => {
+      map.invalidateSize();
+    }, 100);
 
     return () => {
       map.remove();
@@ -43,6 +49,7 @@ export default function SahihAtlas() {
     };
   }, []);
 
+  // Update Markers & Polylines whenever Epoch or Event changes
   useEffect(() => {
     const map = mapInstanceRef.current;
     const layerGroup = layerGroupRef.current;
@@ -53,8 +60,8 @@ export default function SahihAtlas() {
     const coordsList = currentEpoch.events.map((ev) => ev.coords);
     L.polyline(coordsList, {
       color: '#10b981',
-      weight: 2,
-      opacity: 0.45,
+      weight: 2.5,
+      opacity: 0.7,
       dashArray: '6, 6'
     }).addTo(layerGroup);
 
@@ -62,7 +69,7 @@ export default function SahihAtlas() {
       const isSelected = idx === eventIdx;
       const marker = L.circleMarker(ev.coords, {
         radius: isSelected ? 10 : 6,
-        fillColor: isSelected ? '#10b981' : '#334155',
+        fillColor: isSelected ? '#10b981' : '#1e293b',
         color: isSelected ? '#ecfdf5' : '#94a3b8',
         weight: 2,
         fillOpacity: 0.95
@@ -169,7 +176,10 @@ export default function SahihAtlas() {
               {currentEvent.source}
             </p>
 
-            <div className="mt-4 p-3.5 rounded-xl bg-slate-950/90 border border-slate-800/90 text-right" dir="rtl">
+            <div
+              className="mt-4 p-3.5 rounded-xl bg-slate-950/90 border border-slate-800/90 text-right"
+              dir="rtl"
+            >
               <p className="text-lg leading-loose text-emerald-200 font-serif">
                 {currentEvent.arabicText}
               </p>
@@ -234,12 +244,12 @@ export default function SahihAtlas() {
                 <div className="text-[11px] font-mono text-emerald-400">
                   {ev.year} • {ev.location}
                 </div>
-                <div className="text-xs font-medium truncate mt-0.5">{ev.title}</div>
-              </button>
-            ))}
-          </div>
-        </div>
-      </footer>
-    </div>
-  );
+{ev.title}
+
+))}
+
+
+
+
+);
 }
