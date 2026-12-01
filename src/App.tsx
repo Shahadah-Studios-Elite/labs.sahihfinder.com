@@ -104,18 +104,15 @@ export default function App() {
     setErrorMsg('');
 
     try {
+      const formData = new FormData();
+      formData.append('access_key', '0f669422-bfd6-40e3-9f10-67d6bbb42c9e');
+      formData.append('subject', 'New SahihFinder Labs Hackathon Waitlist Signup');
+      formData.append('from_name', 'SahihFinder Labs');
+      formData.append('email', email.trim());
+
       const response = await fetch('https://web3forms.com', {
         method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Accept: 'application/json'
-        },
-        body: JSON.stringify({
-          access_key: '0f669422-bfd6-40e3-9f10-67d6bbb42c9e',
-          subject: 'New SahihFinder Labs Hackathon Waitlist Signup',
-          from_name: 'SahihFinder Labs',
-          email: email.trim()
-        })
+        body: formData
       });
 
       const result = await response.json();
@@ -124,14 +121,16 @@ export default function App() {
         setSubscribed(true);
         setEmail('');
       } else {
-        setErrorMsg(result.message || 'Could not submit right now. Please try again.');
+        setErrorMsg(result.message || 'Submission failed. Please try again.');
       }
-    } catch {
-      setErrorMsg('Network error. Please check your connection and try again.');
+    } catch (err) {
+      console.error('Web3Forms error:', err);
+      setErrorMsg('Blocked by browser extension or network firewall. Try disabling ad-blockers.');
     } finally {
       setLoading(false);
     }
   };
+
 
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100 font-sans selection:bg-emerald-500/30 selection:text-emerald-200">
