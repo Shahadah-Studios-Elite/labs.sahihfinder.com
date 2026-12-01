@@ -279,34 +279,32 @@ export default function App() {
                     <span>You're on the list! We'll notify you when registration opens.</span>
                   </div>
                 ) : (
-                  <form onSubmit={handleNotify} className="flex flex-col sm:flex-row gap-3 max-w-md">
-                    <input
-                      type="email"
-                      required
-                      disabled={loading}
-                      value={email}
-                      onChange={(e) => setEmail(e.target.value)}
-                      placeholder="developer@domain.com"
-                      className="flex-1 px-4 py-2.5 rounded-xl bg-slate-950 border border-slate-800 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-emerald-500 disabled:opacity-50"
-                    />
-                    <button
-                      type="submit"
-                      disabled={loading}
-                      className="px-5 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold text-sm transition-colors flex items-center justify-center gap-2 disabled:opacity-60"
-                    >
-                      {loading ? (
-                        <>
-                          <Loader2 className="w-4 h-4 animate-spin" />
-                          Sending...
-                        </>
-                      ) : (
-                        <>
-                          <Bell className="w-4 h-4" />
-                          Notify Me
-                        </>
-                      )}
-                    </button>
-                  </form>
+                  <form
+  action="https://web3forms.com"
+  method="POST"
+  className="flex flex-col sm:flex-row gap-3 max-w-md"
+>
+  <input type="hidden" name="access_key" value="0f669422-bfd6-40e3-9f10-67d6bbb42c9e" />
+  <input type="hidden" name="subject" value="New SahihFinder Labs Hackathon Waitlist Signup" />
+  <input type="hidden" name="from_name" value="SahihFinder Labs" />
+  <input type="hidden" name="redirect" value="https://sahihfinder.com" />
+
+  <input
+    type="email"
+    name="email"
+    required
+    placeholder="developer@domain.com"
+    className="flex-1 px-4 py-2.5 rounded-xl bg-slate-950 border border-slate-800 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-emerald-500"
+  />
+  <button
+    type="submit"
+    className="px-5 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold text-sm transition-colors flex items-center justify-center gap-2"
+  >
+    <Bell className="w-4 h-4" />
+    Notify Me
+  </button>
+</form>
+
                 )}
 
                 {errorMsg && <p className="mt-2.5 text-xs text-rose-400">{errorMsg}</p>}
