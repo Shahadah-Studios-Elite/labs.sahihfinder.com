@@ -38,37 +38,8 @@ const EXPERIMENTS: Experiment[] = [
       'Interactive geography and timeline mapping authenticated Hadith narrations across historical epochs and scholarly centers.',
     tags: ['Leaflet', 'React', 'Geography'],
     link: './sahih-atlas/'
-  },
-  {
-    id: 2,
-    title: 'Semantic Hadith Search Engine',
-    category: 'AI & NLP',
-    status: 'In Testing',
-    description:
-      'Vector-based search engine allowing natural language queries across authenticated narrations with contextual cross-referencing.',
-    tags: ['Embeddings', 'React', 'Vector DB'],
-    link: '#'
-  },
-  {
-    id: 3,
-    title: 'Classical Arabic Root Analyzer',
-    category: 'Linguistics',
-    status: 'Prototype',
-    description:
-      'Morphological breakdown tool extracting triliteral roots and classical dictionary definitions on hover.',
-    tags: ['NLP', 'Morphology', 'WebAssembly'],
-    link: '#'
-  },
-  {
-    id: 4,
-    title: 'SahihFinder Public GraphQL API',
-    category: 'Developer Tools',
-    status: 'Alpha',
-    description:
-      'High-speed, rate-limit-friendly API endpoint for developers building educational and research applications.',
-    tags: ['GraphQL', 'Edge Cache', 'Open Source'],
-    link: '#'
   }
+  
 ];
 
 const UPCOMING_HACKATHONS: Hackathon[] = [
