@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react';
 import { resolve } from 'path';
 
 export default defineConfig({
-  base: '/las.sahihfinder.com/',
+  base: '/labs.sahihfinder.com/',
   plugins: [react()],
   build: {
     rollupOptions: {
