@@ -76,7 +76,7 @@ const UPCOMING_HACKATHONS: Hackathon[] = [
     id: 'hack-1',
     title: 'SahihFinder Global Builders Sprint 01',
     timeline: 'Q1 2027 • Virtual',
-    prizePool: '$5,000 in Grants & Credits',
+    prizePool: 'Official appname.sahihfinder.com & Credits',
     focus:
       'Open-source tools for Islamic scholarship, verification workflows, and accessible learning interfaces.'
   },
