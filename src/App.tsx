@@ -45,7 +45,7 @@ const EXPERIMENTS: Experiment[] = [
     status: 'Prototype',
     description: 'Like a 3D interactive live map of the Sahih Hadith and seerah!',
     tags: ['JSX', 'TypeScirpt', 'React'],
-    link: '/sahih-atlas'
+    link: './sahih-atlas'
   },
   {
     id: 3,
