@@ -256,7 +256,8 @@ export default function App() {
           ))}
         </div>
       </section>
-      {/* Hackathons Coming Soon Section */}
+     
+          {/* Hackathons Coming Soon Section */}
       <section id="hackathons" className="max-w-6xl mx-auto px-6 py-20 border-t border-slate-800/60">
         <div className="rounded-3xl bg-gradient-to-b from-slate-900 to-slate-950 border border-slate-800 p-8 md:p-12 relative overflow-hidden">
           <div className="flex flex-col lg:flex-row gap-12 justify-between">
@@ -271,43 +272,21 @@ export default function App() {
                 tools powered by SahihFinder APIs.
               </p>
 
-              {/* Notification Form */}
+              {/* Google Form Waitlist Button */}
               <div className="mt-8">
-                {subscribed ? (
-                  <div className="inline-flex items-center gap-2 text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-4 py-3 rounded-xl text-sm">
-                    <CheckCircle2 className="w-4 h-4 shrink-0" />
-                    <span>You're on the list! We'll notify you when registration opens.</span>
-                  </div>
-                ) : (
-                  <form
-  action="https://web3forms.com"
-  method="POST"
-  className="flex flex-col sm:flex-row gap-3 max-w-md"
->
-  <input type="hidden" name="access_key" value="0f669422-bfd6-40e3-9f10-67d6bbb42c9e" />
-  <input type="hidden" name="subject" value="New SahihFinder Labs Hackathon Waitlist Signup" />
-  <input type="hidden" name="from_name" value="SahihFinder Labs" />
-  <input type="hidden" name="redirect" value="https://sahihfinder.com" />
-
-  <input
-    type="email"
-    name="email"
-    required
-    placeholder="developer@domain.com"
-    className="flex-1 px-4 py-2.5 rounded-xl bg-slate-950 border border-slate-800 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-emerald-500"
-  />
-  <button
-    type="submit"
-    className="px-5 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold text-sm transition-colors flex items-center justify-center gap-2"
-  >
-    <Bell className="w-4 h-4" />
-    Notify Me
-  </button>
-</form>
-
-                )}
-
-                {errorMsg && <p className="mt-2.5 text-xs text-rose-400">{errorMsg}</p>}
+                <a
+                  href="https://docs.google.com/forms/d/e/1FAIpQLScphQmiR5_WZY6mgxXzOGd1yexdMdnv5IhTdznPWZg2Tar-uQ/viewform?usp=dialog"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold text-sm transition-colors shadow-lg shadow-emerald-500/20"
+                >
+                  <Bell className="w-4 h-4" />
+                  Join Hackathon Waitlist
+                  <ArrowUpRight className="w-4 h-4" />
+                </a>
+                <p className="mt-2.5 text-xs text-slate-500">
+                  Opens our official Google Form waitlist in a new tab.
+                </p>
               </div>
             </div>
 
@@ -338,3 +317,4 @@ export default function App() {
     </div>
   );
 }
+
