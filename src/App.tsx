@@ -38,8 +38,17 @@ const EXPERIMENTS: Experiment[] = [
       'Interactive geography and timeline mapping authenticated Hadith narrations across historical epochs and scholarly centers.',
     tags: ['Leaflet', 'React', 'Geography'],
     link: './sahih-atlas/'
-  }
-  
+  },
+  {
+    id: 1,
+    title: 'SahihAgent - AI agent Emulator',
+    category: 'AI',
+    status: 'Live Beta',
+    description:
+      'Interactive AI chatbot to help with Islam and Sahih hadith!',
+    tags: ['TypeScript', 'React', 'AI'],
+    link: './sahihagent/'
+  } 
 ];
 
 const UPCOMING_HACKATHONS: Hackathon[] = [
@@ -60,7 +69,7 @@ export default function App() {
   const [subscribed, setSubscribed] = useState<boolean>(false);
   const [errorMsg, setErrorMsg] = useState<string>('');
 
-  const categories = ['All', 'Data Viz', 'Developer Tools'];
+  const categories = ['All', 'Data Viz', 'Developer Tools', 'AI'];
 
   const filteredExperiments =
     selectedCategory === 'All'
