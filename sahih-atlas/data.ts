@@ -23,7 +23,7 @@ export const ATLAS_DATA: AtlasEpoch[] = [
   {
     id: 'epoch-1',
     number: '01',
-    title: 'Prophetic Era (Revelation & Medina)',
+    title: 'Prophetic Era (Mecca, Ta’if & Medina)',
     arabic: 'عصر النبوة',
     span: '13 BH — 11 AH (610 — 632 CE)',
     events: [
@@ -39,6 +39,20 @@ export const ATLAS_DATA: AtlasEpoch[] = [
           'The Angel Jibril came to him in Cave Hira and said: "Read!" He replied: "I am not a reader..."',
         context:
           'Recorded as the opening narration of Sahih al-Bukhari, establishing the geographic and spiritual origin of Wahy in Mecca.'
+      },
+      {
+        year: '619 CE (3 BH)',
+        location: 'Ta’if, Hijaz',
+        coords: [21.2854, 40.4262],
+        title: 'Mercy at Ta’if & The Angel of the Mountains',
+        source: 'Sahih al-Bukhari 3231 • Sahih Muslim 1795',
+        narrator: 'Aisha bint Abi Bakr (may Allah be pleased with her)',
+        arabicText:
+          'بَلْ أَرْجُو أَنْ يُخْرِجَ اللَّهُ مِنْ أَصْلَابِهِمْ مَنْ يَعْبُدُ اللَّهَ وَحْدَهُ لَا يُشْرِكُ بِهِ شَيْئًا',
+        translation:
+          'Rather, I hope that Allah will bring forth from their descendants those who will worship Allah alone without associating anything with Him.',
+        context:
+          'Spoken after the Prophet ﷺ was rejected in Ta’if, illustrating Prophetic forbearance and long-term vision.'
       },
       {
         year: '622 CE (1 AH)',
@@ -95,11 +109,26 @@ export const ATLAS_DATA: AtlasEpoch[] = [
         title: 'Abu al-Darda & The Seekers of Knowledge',
         source: 'Sahih Muslim 2699',
         narrator: 'Abu al-Darda (may Allah be pleased with him)',
-        arabicText: 'مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ طَرِيقًا إِلَى الْجَنَّةِ',
+        arabicText:
+          'مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ طَرِيقًا إِلَى الْجَنَّةِ',
         translation:
           'Whoever treads a path seeking knowledge, Allah will make easy for him a path to Paradise.',
         context:
           'Scholars traveled from Medina to Damascus specifically to verify single narrations directly from Companions.'
+      },
+      {
+        year: '678 CE (58 AH)',
+        location: 'Fustat (Cairo), Egypt',
+        coords: [30.0061, 31.2306],
+        title: 'Abdullah ibn Amr & Al-Sahifah al-Sadiqah',
+        source: 'Sahih al-Bukhari 113',
+        narrator: 'Abu Hurayrah & Abdullah ibn Amr (may Allah be pleased with them)',
+        arabicText:
+          'مَا مِنْ أَحَدٍ مِنْ أَصْحَابِ النَّبِيِّ ﷺ أَكْثَرَ حَدِيثًا عَنْهُ مِنِّي إِلَّا مَا كَانَ مِنْ عَبْدِ اللَّهِ بْنِ عَمْرٍو فَإِنَّهُ كَانَ يَكْتُبُ وَلَا أَكْتُبُ',
+        translation:
+          'None of the Companions of the Prophet ﷺ narrated more Hadith than I, except Abdullah ibn Amr, for he used to write them down while I did not.',
+        context:
+          'Abdullah ibn Amr settled in Egypt, preserving his written scroll (Al-Sahifah al-Sadiqah) which fed into major Egyptian chains.'
       },
       {
         year: '719 CE (101 AH)',
@@ -123,6 +152,19 @@ export const ATLAS_DATA: AtlasEpoch[] = [
     arabic: 'عصر تدوين الصحيح',
     span: '194 AH — 275 AH (810 — 889 CE)',
     events: [
+      {
+        year: '826 CE (211 AH)',
+        location: 'Sana’a, Yemen',
+        coords: [15.3694, 44.191],
+        title: 'The Musannaf of Abd al-Razzaq al-San’ani',
+        source: 'Transmitted into Sahih al-Bukhari & Sahih Muslim',
+        narrator: 'Abd al-Razzaq al-San’ani & Imam Ahmad ibn Hanbal',
+        arabicText: 'رَحَلَ أَحْمَدُ بْنُ حَنْبَلٍ وَيَحْيَى بْنُ مَعِينٍ إِلَى صَنْعَاءَ',
+        translation:
+          'Imam Ahmad ibn Hanbal and Yahya ibn Ma’in journeyed on foot from Baghdad to Sana’a to verify the narrations of Ma’mar ibn Rashid.',
+        context:
+          'Yemen served as a vital bridge preserving early Medinan and Basran chains through Ma’mar ibn Rashid.'
+      },
       {
         year: '846 CE (232 AH)',
         location: 'Bukhara, Transoxiana',
@@ -152,7 +194,7 @@ export const ATLAS_DATA: AtlasEpoch[] = [
       },
       {
         year: '888 CE (275 AH)',
-        location: 'Basra & Baghdad, Iraq',
+        location: 'Baghdad & Basra, Iraq',
         coords: [33.3152, 44.3661],
         title: 'The Sunan & Verification Network',
         source: 'Abu Dawud, Al-Tirmidhi, Al-Nasai, Ibn Majah',
@@ -163,6 +205,54 @@ export const ATLAS_DATA: AtlasEpoch[] = [
           'The chain of transmission (Isnad) is part of the religion; were it not for the Isnad, whoever wished would say whatever they wished.',
         context:
           'Baghdad and Basra served as the central hubs where Hadith critics cross-examined narrators across regions.'
+      }
+    ]
+  },
+  {
+    id: 'epoch-4',
+    number: '04',
+    title: 'Global Commentaries & Preservation',
+    arabic: 'عصر الشروح والحفاظ',
+    span: '368 AH — 852 AH (978 — 1449 CE)',
+    events: [
+      {
+        year: '1071 CE (463 AH)',
+        location: 'Cordoba, Al-Andalus',
+        coords: [37.8882, -4.7794],
+        title: 'Ibn Abd al-Barr & Al-Tamhid',
+        source: 'Al-Tamhid & Al-Istidhkar (Muwatta & Sahihayn)',
+        narrator: 'Yusuf ibn Abd al-Barr al-Qurtubi (368–463 AH)',
+        arabicText: 'طَلَبُ الْعِلْمِ فَرِيضَةٌ عَلَى كُلِّ مُسْلِمٍ',
+        translation:
+          'Seeking knowledge is an obligation upon every Muslim — preserved across the westernmost reaches of Al-Andalus.',
+        context:
+          'Cordoba became the western hub of Hadith scholarship, linking Andalusian chains back to Medina and Egypt.'
+      },
+      {
+        year: '1277 CE (676 AH)',
+        location: 'Damascus & Nawa, Levant',
+        coords: [32.8903, 36.0394],
+        title: 'Imam al-Nawawi & Al-Minhaj (Sharh Sahih Muslim)',
+        source: 'Al-Minhaj fi Sharh Sahih Muslim ibn al-Hajjaj',
+        narrator: 'Yahya ibn Sharaf al-Nawawi (631–676 AH)',
+        arabicText: 'الدِّينُ النَّصِيحَةُ',
+        translation:
+          'The religion is sincere advice (Nasihah) — unpacked in Al-Nawawi’s classic commentary on Sahih Muslim.',
+        context:
+          'Imam al-Nawawi synthesized linguistic, legal, and narrator analyses into the standard commentary on Sahih Muslim.'
+      },
+      {
+        year: '1428 CE (832 AH)',
+        location: 'Cairo, Egypt',
+        coords: [30.0444, 31.2357],
+        title: 'Ibn Hajar al-Asqalani & Fath al-Bari',
+        source: 'Fath al-Bari fi Sharh Sahih al-Bukhari',
+        narrator: 'Ahmad ibn Ali ibn Hajar al-Asqalani (773–852 AH)',
+        arabicText: 'لَا هِجْرَةَ بَعْدَ الْفَتْحِ وَلَكِنْ جِهَادٌ وَنِيَّةٌ',
+        translation:
+          'There is no migration after the Conquest (of Mecca), but rather striving and sincere intention.',
+        context:
+          'Completed in Cairo after 25 years of research, Fath al-Bari remains the most comprehensive commentary on Sahih al-Bukhari.'
       }
     ]
   }
