@@ -6,10 +6,9 @@ import {
   ArrowUpRight,
   Terminal,
   Bell,
-  Menu,
-  X
+  CheckCircle2,
+  Loader2
 } from 'lucide-react';
-
 
 interface Experiment {
   id: number;
@@ -106,21 +105,18 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100 font-sans selection:bg-emerald-500/30 selection:text-emerald-200">
-           {/* Responsive Navigation */}
-      <nav className="border-b border-slate-800/80 bg-slate-950/90 backdrop-blur-md sticky top-0 z-50">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
-          {/* Brand Logo */}
-          <a href="#" className="flex items-center gap-2 shrink-0">
+      {/* Navigation */}
+      <nav className="border-b border-slate-800/80 bg-slate-950/80 backdrop-blur-md sticky top-0 z-50">
+        <div className="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+          <div className="flex items-center gap-2.5">
             <div className="w-8 h-8 rounded-lg bg-emerald-500/10 border border-emerald-500/30 flex items-center justify-center text-emerald-400">
               <FlaskConical className="w-4 h-4" />
             </div>
-            <span className="font-bold tracking-tight text-base sm:text-lg">
+            <span className="font-bold tracking-tight text-lg">
               labs.<span className="text-emerald-400">sahihfinder</span>.com
             </span>
-          </a>
-
-          {/* Desktop Links */}
-          <div className="hidden md:flex items-center gap-6 text-sm text-slate-400">
+          </div>
+          <div className="flex items-center gap-6 text-sm text-slate-400">
             <a href="#experiments" className="hover:text-white transition-colors">
               Experiments
             </a>
@@ -139,54 +135,8 @@ export default function App() {
               Main Site <ArrowUpRight className="w-3.5 h-3.5" />
             </a>
           </div>
-
-          {/* Mobile Menu Button */}
-          <button
-            type="button"
-            aria-label="Toggle Menu"
-            onClick={() => setMobileMenuOpen((prev) => !prev)}
-            className="md:hidden p-2 rounded-lg text-slate-400 hover:text-white hover:bg-slate-900 border border-slate-800 transition-colors"
-          >
-            {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
-          </button>
         </div>
-
-        {/* Mobile Dropdown Menu */}
-        {mobileMenuOpen && (
-          <div className="md:hidden border-t border-slate-800/80 bg-slate-950 px-4 py-4 space-y-3 text-sm">
-            <a
-              href="#experiments"
-              onClick={() => setMobileMenuOpen(false)}
-              className="block py-2 text-slate-300 hover:text-emerald-400"
-            >
-              Experiments
-            </a>
-            <a
-              href="./sahih-atlas/"
-              onClick={() => setMobileMenuOpen(false)}
-              className="block py-2 text-slate-300 hover:text-emerald-400"
-            >
-              Sahih Atlas
-            </a>
-            <a
-              href="#hackathons"
-              onClick={() => setMobileMenuOpen(false)}
-              className="block py-2 text-slate-300 hover:text-emerald-400"
-            >
-              Hackathons
-            </a>
-            <a
-              href="https://sahihfinder.com"
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex items-center gap-1 pt-2 text-emerald-400 font-medium border-t border-slate-800/80 w-full"
-            >
-              Main Site <ArrowUpRight className="w-3.5 h-3.5" />
-            </a>
-          </div>
-        )}
       </nav>
-
 
       {/* Hero Section */}
       <header className="max-w-6xl mx-auto px-6 pt-20 pb-16 border-b border-slate-800/60">
@@ -338,4 +288,3 @@ export default function App() {
     </div>
   );
 }
-
