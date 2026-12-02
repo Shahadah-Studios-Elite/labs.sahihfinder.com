@@ -60,7 +60,7 @@ export default function App() {
   const [subscribed, setSubscribed] = useState<boolean>(false);
   const [errorMsg, setErrorMsg] = useState<string>('');
 
-  const categories = ['All', 'Data Viz', 'AI & NLP', 'Linguistics', 'Developer Tools'];
+  const categories = ['All', 'Data Viz', 'Developer Tools'];
 
   const filteredExperiments =
     selectedCategory === 'All'
