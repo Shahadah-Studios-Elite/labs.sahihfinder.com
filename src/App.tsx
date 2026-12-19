@@ -43,7 +43,7 @@ const EXPERIMENTS: Experiment[] = [
     id: 1,
     title: 'SahihAgent - AI agent Emulator',
     category: 'AI',
-    status: 'Live Beta',
+    status: 'Shipped',
     description:
       'Interactive AI chatbot to help with Islam and Sahih hadith!',
     tags: ['TypeScript', 'React', 'AI'],
